@@ -1,0 +1,31 @@
+nohup: ignoring input
+=== C1: loss 0%, RTT 20 ms ===
+  rudp run 1: 17.92 Mbps, 9.36 s, 0 retx, hash yes
+  tcp  run 1: 18.58 Mbps, 9.03 s
+  rudp run 2: 17.98 Mbps, 9.33 s, 0 retx, hash yes
+  tcp  run 2: 18.33 Mbps, 9.15 s
+  rudp run 3: 17.76 Mbps, 9.45 s, 0 retx, hash yes
+  tcp  run 3: 18.05 Mbps, 9.29 s
+=== C2: loss 1%, RTT 100 ms ===
+  rudp run 1: 0.83 Mbps, 202.17 s, 201 retx, hash yes
+  tcp  run 1: 2.10 Mbps, 79.73 s
+  rudp run 2: 0.77 Mbps, 216.72 s, 225 retx, hash yes
+  tcp  run 2: 2.55 Mbps, 65.81 s
+  rudp run 3: 0.83 Mbps, 202.99 s, 199 retx, hash yes
+  tcp  run 3: 1.08 Mbps, 155.35 s
+=== C3: loss 5%, RTT 200 ms ===
+  rudp run 1: 0.19 Mbps, 902.06 s, 1424 retx, hash yes
+  tcp  run 1: 0.34 Mbps, 491.48 s
+  rudp run 2: 0.14 Mbps, 1214.41 s, 1472 retx, hash yes
+  tcp  run 2: 0.27 Mbps, 630.01 s
+  rudp run 3: 0.18 Mbps, 951.85 s, 1330 retx, hash yes
+  tcp  run 3: 0.31 Mbps, 534.52 s
+
+condition proto  goodput mean ± std (Mbps)   time mean ± std (s)
+C1        rudp      17.89 ± 0.11              9.38 ± 0.06
+C1        tcp       18.32 ± 0.27              9.16 ± 0.13
+C2        rudp       0.81 ± 0.03            207.29 ± 8.17
+C2        tcp        1.91 ± 0.75            100.30 ± 48.18
+C3        rudp       0.17 ± 0.03           1022.77 ± 167.82
+C3        tcp        0.31 ± 0.04            552.00 ± 70.90
+saved: results/results.csv
