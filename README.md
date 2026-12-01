@@ -175,4 +175,4 @@ sudo ip netns exec s tcpdump -i vs0 -U -w mycapture.pcapng udp port 9000
 
 ## AI-use disclosure
 
-[Paste your disclosure here, matching what you actually did.]
+AI assistance was used to understand technical concepts, draft and edit the project proposal, and prepare this technical report and its diagrams using project materials. It was also used to assist with virtual machine and Linux environment setup, as well as debugging the project code and scripts. 
